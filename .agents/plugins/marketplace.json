@@ -2178,6 +2178,19 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "unforgit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/unforgit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NOT_REQUIRED"
+      },
+      "category": "Developer Tools"
     }
+
   ]
 }
